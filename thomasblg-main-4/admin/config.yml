@@ -1,0 +1,148 @@
+backend:
+  name: github
+  repo: kutilov202-ai/thomasblg
+  branch: main
+
+media_folder: "images"
+public_folder: "/thomasblg/images"
+
+collections:
+  - name: "women_everyday"
+    label: "Женская: На каждый день"
+    folder: "content/women_everyday"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: &product_fields
+      - { label: "Название", name: "title", widget: "string" }
+      - { label: "Артикул", name: "sku", widget: "string", required: false }
+      - { label: "Цена", name: "price", widget: "number" }
+      - { label: "Описание", name: "description", widget: "text", required: false }
+      - { label: "Главное фото", name: "image", widget: "image" }
+      - { label: "Второе фото (необязательно)", name: "image2", widget: "image", required: false }
+      - { label: "Материал", name: "material", widget: "string", required: false }
+      - { label: "Цвет", name: "color", widget: "string", required: false }
+      - { label: "Сезон", name: "season", widget: "string", required: false }
+      - { label: "Страна производства", name: "country", widget: "string", required: false }
+      - { label: "Размеры (через запятую)", name: "sizes", widget: "string", required: false }
+      - { label: "Добавить в Новинки", name: "is_new", widget: "boolean", default: false }
+
+  - name: "women_weekend"
+    label: "Женская: Выходного дня"
+    folder: "content/women_weekend"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "women_pants"
+    label: "Женская: Брюки"
+    folder: "content/women_pants"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "women_jeans"
+    label: "Женская: Джинсы"
+    folder: "content/women_jeans"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "women_sport"
+    label: "Женская: Спорт"
+    folder: "content/women_sport"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "outerwear_jackets"
+    label: "Верхняя одежда: Куртки"
+    folder: "content/outerwear_jackets"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "outerwear_coats"
+    label: "Верхняя одежда: Шубы"
+    folder: "content/outerwear_coats"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "outerwear_down"
+    label: "Верхняя одежда: Пуховики"
+    folder: "content/outerwear_down"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "shoes_winter"
+    label: "Обувь: Зима"
+    folder: "content/shoes_winter"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "shoes_spring"
+    label: "Обувь: Весна"
+    folder: "content/shoes_spring"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "shoes_summer"
+    label: "Обувь: Лето"
+    folder: "content/shoes_summer"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "shoes_autumn"
+    label: "Обувь: Осень"
+    folder: "content/shoes_autumn"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "bags_leather"
+    label: "Сумки: Натуральная кожа"
+    folder: "content/bags_leather"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "bags_textile"
+    label: "Сумки: Текстиль"
+    folder: "content/bags_textile"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "bags_suitcases"
+    label: "Сумки: Чемоданы"
+    folder: "content/bags_suitcases"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields
+
+  - name: "accessories"
+    label: "Аксессуары"
+    folder: "content/accessories"
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    fields: *product_fields

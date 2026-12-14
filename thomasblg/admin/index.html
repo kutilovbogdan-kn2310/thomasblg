@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THOMAS — Администрирование</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #171715; --muted: #77756f; --line: #e9e7e2; --paper: #fff; --serif: "Playfair Display", Georgia, serif; --sans: "Onest", Arial, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-weight: 300; display: flex; flex-direction: column; min-height: 100vh; }
+    .top { height: 30px; background: #1d1d1b; color: white; display: grid; place-items: center; font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
+    header { height: 82px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: center; }
+    .logo { font: 400 30px var(--serif); letter-spacing: .23em; text-align: center; text-decoration: none; color: inherit; }
+    .logo small { display: block; font: 7px var(--sans); letter-spacing: .34em; margin-top: 8px; }
+    main { flex: 1; max-width: 1120px; margin: 0 auto; padding: 75px 5% 100px; width: 100%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+    .eyebrow { font-size: 9px; letter-spacing: .2em; color: var(--muted); text-transform: uppercase; }
+    h1 { font: 400 clamp(38px, 5vw, 58px) var(--serif); margin: 14px 0; }
+    p { font-size: 11px; color: var(--muted); line-height: 1.9; max-width: 550px; margin-bottom: 40px; }
+    .link { display: inline-block; background: #1d1d1b; color: white; padding: 20px 35px; text-decoration: none; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; border: 1px solid #1d1d1b; transition: all 0.2s; }
+    .link:hover { background: white; color: #1d1d1b; }
+    .note { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 20px; font-size: 10px; color: var(--muted); max-width: 600px; }
+  </style>
+</head>
+<body>
+  <div class="top">THOMAS · ADMINISTRATION</div>
+  <header>
+    <a class="logo" href="/">THOMAS<small>CONTEMPORARY WARDROBE</small></a>
+  </header>
+  <main>
+    <div class="eyebrow">Личный кабинет бренда</div>
+    <h1>Управление магазином</h1>
+    <p>Нажмите на кнопку ниже, чтобы перейти в редактор. В редакторе слева вы сможете выбрать нужный раздел: добавить товары или изменить тексты на главной странице.</p>
+    <a class="link" href="./cms.html">Открыть редактор ↗</a>
+    <div class="note">Внимание: изменения, которые вы вносите в редакторе, необходимо подтверждать кнопкой «Publish» (Сохранить) в правом верхнем углу. После сохранения подождите 1-2 минуты, чтобы сайт обновился.</div>
+  </main>
+</body>
+</html>
